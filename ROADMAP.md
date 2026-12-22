@@ -8,6 +8,11 @@ Ordem de ataque, uma trava por vez. Detalhe e critério de pronto em cada issue.
 4. WhatsApp Business via Telnyx Paid com coexistência — issue #4
 5. Aplicar preços oficiais no site e corrigir cadastro — issue #5
 
+## Estado da plataforma própria
+- Interface estruturada: Dashboard, Sala de Comando, Pedidos, CRM, Tráfego, Produtos, Financeiro e Integrações
+- Pedidos, pagamentos, deduplicação e mapeadores Logzz, PAYT e Skale testados
+- Meta e WhatsApp propositalmente fora por enquanto, aguardando o Lucca conectar para dados concretos
+
 ## Já funcionando
 - Portaria Cloudflare recebendo Logzz, PAYT e Skale, com duplicados ignorados
 - Dashboard com lucro, faturamento, gasto, ROI e pedidos, demonstrativos fora dos números reais
