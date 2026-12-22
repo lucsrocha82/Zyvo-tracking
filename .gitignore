@@ -1,0 +1,23 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.dev.vars
+
+# Dependências e build
+node_modules/
+dist/
+build/
+.next/
+.wrangler/
+
+# Sistema e editor
+.DS_Store
+.vscode/
+.idea/
+
+# Dados locais
+*.sqlite
+*.db
