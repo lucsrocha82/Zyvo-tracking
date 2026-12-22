@@ -1,0 +1,8 @@
+{
+  "name": "zyvo-tracking",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node packages/core/src/money.test.js"
+  }
+}
