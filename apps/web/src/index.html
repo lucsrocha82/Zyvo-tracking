@@ -1,12 +1,29 @@
 <!doctype html>
-<html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zyvo Tracking</title></head>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zyvo Tracking</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
-<main>
-<h1>Zyvo Tracking</h1>
-<p>Plataforma própria em construção. Dashboard, Sala de Comando, Pedidos, CRM, Tráfego, Produtos, Financeiro e Integrações.</p>
-<p>Regra da casa: faturamento não é dinheiro recebido.</p>
-</main>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">Z</span><div><strong>ZYVO</strong><small>Tracking</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <button id="themeBtn" type="button">Tema escuro</button>
+      <p>Regra da casa<br><strong>Faturamento não é dinheiro recebido.</strong></p>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div><h1 id="pageTitle">Dashboard</h1><p id="pageSub">Lucro, faturamento, gasto, ROI e pedidos em tempo real.</p></div>
+      <div class="top-actions"><span class="pill ok">Portaria ativa</span><button class="primary" type="button">Instalar app</button></div>
+    </header>
+    <section id="view"></section>
+  </main>
+</div>
+<script src="app.js"></script>
 </body>
 </html>
