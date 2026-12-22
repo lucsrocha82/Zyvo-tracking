@@ -2,7 +2,7 @@
   "name": "zyvo-tracking",
   "private": true,
   "scripts": {
-    "test": "node packages/core/src/money.test.js && node packages/core/src/orders.test.js"
+    "test": "node packages/core/src/money.test.js && node packages/core/src/orders.test.js && node packages/core/src/ingest.test.js"
   },
   "type": "module"
 }
